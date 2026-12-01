@@ -1,8 +1,8 @@
 {
- "key": "d05ae7a7",
+ "key": "d4c3e94c",
  "stars": 6,
- "contributions": 922,
- "repos": 31,
+ "contributions": 925,
+ "repos": 32,
  "followers": 16,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   889764
+   935623
   ],
   [
    "HTML",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 1,
     "today": true
    },
@@ -184,7 +184,7 @@
   {
    "name": "ConferenceLibrary",
    "url": "https://github.com/Chujo58/ConferenceLibrary",
-   "text": "",
+   "text": "Library of references for presentations at conferences",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -247,6 +247,15 @@
    "topics": []
   },
   {
+   "name": "ObsidianCode",
+   "url": "https://github.com/Chujo58/ObsidianCode",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "mochiboard",
    "url": "https://github.com/Chujo58/mochiboard",
    "text": "A cozy planning canvas for your Mac, with Mochi (a pixel goo powered by Claude Code) inside.",
@@ -267,7 +276,7 @@
   {
    "name": "ConferenceLibrary",
    "url": "https://github.com/Chujo58/ConferenceLibrary",
-   "text": "",
+   "text": "Library of references for presentations at conferences",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
