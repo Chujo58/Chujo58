@@ -1,0 +1,475 @@
+{
+ "key": "d05ae7a7",
+ "stars": 6,
+ "contributions": 922,
+ "repos": 31,
+ "followers": 16,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   4981802
+  ],
+  [
+   "Python",
+   889764
+  ],
+  [
+   "HTML",
+   87510
+  ],
+  [
+   "TypeScript",
+   84343
+  ],
+  [
+   "CSS",
+   79034
+  ],
+  [
+   "JavaScript",
+   65487
+  ],
+  [
+   "TeX",
+   45204
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 10
+ },
+ "pins": [
+  {
+   "name": "GameJam2025",
+   "url": "https://github.com/Chujo58/GameJam2025",
+   "text": "A Titled Lobster Game: made by sleep deprived devs over a weekend... will be updated when sleep schedule is fixed",
+   "fork": false,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "ReadROOT",
+   "url": "https://github.com/Chujo58/ReadROOT",
+   "text": "A .root file reader made with the Spinmob GUI",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "oscfar",
+   "url": "https://github.com/Chujo58/oscfar",
+   "text": "OSCFAR (Order Statistic Constant False Alarm Rate) is a radar signal processing technique used for target detection. It adaptively estimates the noise or clutter power in the vicinity of a potential target and sets a detection threshold accordingly, maintaining a constant false alarm rate regardless of the background noise characteristics.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "code-to-give-2025",
+   "url": "https://github.com/Francklin9999/code-to-give-2025",
+   "text": "Built for Shield of Athena, a Montreal non-profit helping victims of domestic violence, this project won Morgan Stanley’s Code-to-Give 2025. We delivered a simple, safe, and intuitive platform prototype using React and FastAPI to help users quickly access essential resources.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "basebandflow",
+   "url": "https://github.com/Chujo58/basebandflow",
+   "text": "Some scripts and utilities to submit jobs to workflow for the baseband-analysis pipeline",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ConferenceLibrary",
+   "url": "https://github.com/Chujo58/ConferenceLibrary",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "ReadROOT",
+   "url": "https://github.com/Chujo58/ReadROOT",
+   "text": "A .root file reader made with the Spinmob GUI",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "basebandflow",
+   "url": "https://github.com/Chujo58/basebandflow",
+   "text": "Some scripts and utilities to submit jobs to workflow for the baseband-analysis pipeline",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "fitbursting",
+   "url": "https://github.com/Chujo58/fitbursting",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "caelestia",
+   "url": "https://github.com/Chujo58/caelestia",
+   "text": "A very segsy rice",
+   "fork": true,
+   "stars": 1,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "Chujo58",
+   "url": "https://github.com/Chujo58/Chujo58",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "GameJam2025",
+   "url": "https://github.com/Chujo58/GameJam2025",
+   "text": "A Titled Lobster Game: made by sleep deprived devs over a weekend... will be updated when sleep schedule is fixed",
+   "fork": false,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "mochiboard",
+   "url": "https://github.com/Chujo58/mochiboard",
+   "text": "A cozy planning canvas for your Mac, with Mochi (a pixel goo powered by Claude Code) inside.",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "sheettrack",
+   "url": "https://github.com/Chujo58/sheettrack",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ConferenceLibrary",
+   "url": "https://github.com/Chujo58/ConferenceLibrary",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Atlas",
+   "url": "https://github.com/Chujo58/Atlas",
+   "text": "Native Caelestia File Manager",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "CRASIES2026",
+   "url": "https://github.com/Chujo58/CRASIES2026",
+   "text": "Essential signal processing and radio interferometry tutorials.",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "fitburst",
+   "url": "https://github.com/Chujo58/fitburst",
+   "text": "An open-source package of utilities for direct modeling of pulsed features in radio-astrophysical dynamic spectra.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "shell",
+   "url": "https://github.com/Chujo58/shell",
+   "text": "‼️ No waybar here ‼️",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "quickshell-overview",
+   "url": "https://github.com/Chujo58/quickshell-overview",
+   "text": "A standalone workspace overview module for Hyprland using Quickshell.",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Hyprspace",
+   "url": "https://github.com/Chujo58/Hyprspace",
+   "text": "Workspace overview plugin for Hyprland",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "caelestia-old",
+   "url": "https://github.com/Chujo58/caelestia-old",
+   "text": "A very segsy rice",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Calendar",
+   "url": "https://github.com/Chujo58/Calendar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "dotfiles",
+   "url": "https://github.com/Chujo58/dotfiles",
+   "text": "My dotfiles",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "magnetron2_FRB",
+   "url": "https://github.com/Chujo58/magnetron2_FRB",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "winwal",
+   "url": "https://github.com/Chujo58/winwal",
+   "text": "A PowerShell wrapper around the pywal tool",
+   "fork": true,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "Notion-and-Google-Calendar-2-Way-Sync",
+   "url": "https://github.com/Chujo58/Notion-and-Google-Calendar-2-Way-Sync",
+   "text": "2 Way Sync Between Notion Database and Google Calendar",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "oscfar",
+   "url": "https://github.com/Chujo58/oscfar",
+   "text": "OSCFAR (Order Statistic Constant False Alarm Rate) is a radar signal processing technique used for target detection. It adaptively estimates the noise or clutter power in the vicinity of a potential target and sets a detection threshold accordingly, maintaining a constant false alarm rate regardless of the background noise characteristics.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "test_doc",
+   "url": "https://github.com/Chujo58/test_doc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Ruby",
+   "topics": []
+  },
+  {
+   "name": "Website",
+   "url": "https://github.com/Chujo58/Website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "COMP-307-Project",
+   "url": "https://github.com/Chujo58/COMP-307-Project",
+   "text": "McGill Course COMP 307 (Web Development) Final Project",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "LatexTemplate",
+   "url": "https://github.com/Chujo58/LatexTemplate",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "ValidInputs",
+   "url": "https://github.com/Chujo58/ValidInputs",
+   "text": "Validated Inputs for different coding languages!",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Laser2023",
+   "url": "https://github.com/Chujo58/Laser2023",
+   "text": "McGill University Laser Lab for PHYS 339",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "First-HTML-Website",
+   "url": "https://github.com/Chujo58/First-HTML-Website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Honkai-Discord-Bot",
+   "url": "https://github.com/Chujo58/Honkai-Discord-Bot",
+   "text": "Discord Bot for Honkai Impact 3rd",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ROOT-file-reader-GUI",
+   "url": "https://github.com/Chujo58/ROOT-file-reader-GUI",
+   "text": "A .root file reader made with the Spinmob GUI",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
