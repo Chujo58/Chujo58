@@ -1,7 +1,7 @@
 {
- "key": "5635a5eb",
+ "key": "9b901c18",
  "stars": 6,
- "contributions": 925,
+ "contributions": 957,
  "repos": 32,
  "followers": 16,
  "languages": [
@@ -14,20 +14,20 @@
    935623
   ],
   [
-   "HTML",
-   87510
+   "JavaScript",
+   132866
+  ],
+  [
+   "CSS",
+   84543
   ],
   [
    "TypeScript",
    84343
   ],
   [
-   "CSS",
-   79034
-  ],
-  [
-   "JavaScript",
-   65487
+   "HTML",
+   67719
   ],
   [
    "TeX",
@@ -121,22 +121,26 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 15,
     "day": 1,
     "today": false
    },
    {
-    "c": 0,
+    "c": 21,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 10
  },
  "pins": [
@@ -413,12 +417,12 @@
    "topics": []
   },
   {
-   "name": "Website",
-   "url": "https://github.com/Chujo58/Website",
+   "name": "chujo58.github.io",
+   "url": "https://github.com/Chujo58/chujo58.github.io",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   },
   {
