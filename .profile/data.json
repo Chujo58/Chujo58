@@ -1,8 +1,8 @@
 {
- "key": "c7fee933",
+ "key": "37a51580",
  "stars": 6,
  "contributions": 966,
- "repos": 32,
+ "repos": 31,
  "followers": 16,
  "languages": [
   [
@@ -15,11 +15,11 @@
   ],
   [
    "CSS",
-   1451003
+   1438150
   ],
   [
    "Python",
-   940177
+   939297
   ],
   [
    "TypeScript",
@@ -352,15 +352,6 @@
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "dotfiles",
-   "url": "https://github.com/Chujo58/dotfiles",
-   "text": "My dotfiles",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
    "topics": []
   },
   {
