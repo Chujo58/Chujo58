@@ -1,7 +1,7 @@
 {
- "key": "dce01092",
+ "key": "1db23712",
  "stars": 6,
- "contributions": 958,
+ "contributions": 957,
  "repos": 32,
  "followers": 17,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
