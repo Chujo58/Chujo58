@@ -1,5 +1,5 @@
 {
- "key": "ec413d78",
+ "key": "fc3c1f95",
  "stars": 6,
  "contributions": 958,
  "repos": 32,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 10
  },
  "pins": [
